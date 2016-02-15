@@ -27,6 +27,8 @@ A stack effect is a simple description of what a word does to the stack. For exa
 
 ###### sym | A symbol
 
+###### b   | A bool
+
 If a word deals with other types of data, it will explictly name it in the stack effect. For example, `(file -- )` means that a file object is popped off and nothing is pushed onto the stack.
 
 
