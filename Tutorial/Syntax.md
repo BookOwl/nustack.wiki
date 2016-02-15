@@ -36,3 +36,9 @@ Tokens (data and calls) are seperated by whitespace. Any whitespace will work, i
 
 - You must have whitespace or another symbol between two integers, floats, or calls. `123"spam"456.6` is valid, but `spamham` is ambiguous. (Do we want to call spam and ham or spamham? Nustack would call spamham)
 - You do not need to have whitespace between any two strings, symbols, or between brackets (`{}[]`) and surrounding tokens.
+
+### Calls
+**Calls** are how you do things. For example, adding two numbers is done by `1 2 +`. The `+` is a call. It pops two numbers (1 and 2), adds them, and pushes the result to the stack. Calls are also how variables are pushed onto the stack. For example, if x is set equal to "spam", running `x` will lookup the variable x and push it's value onto the stack.
+
+---
+And that's the whole story on Nustack's syntax! If you have any questions, please ask on Gitter or create an issue.
