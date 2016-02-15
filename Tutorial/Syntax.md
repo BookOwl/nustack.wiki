@@ -1,6 +1,6 @@
 # The Nustack Tutorial
 ## Syntax
-AtNustack's core, there are only three types of syntax, **Comments**, **Data**, and **Calls**.
+At Nustack's core, there are only three types of syntax, **Comments**, **Data**, and **Calls**.
 
 ### Comments
 **Comment** are very simple in Nustack. All that you do is put your comment between a `/*` and a `*/`. Anything can go inside a comment, even new lines.
