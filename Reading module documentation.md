@@ -13,21 +13,23 @@ This description is actually quite simple. The first line gives the name of the 
 ## Stack effects
 A stack effect is a simple description of what a word does to the stack. For example, the stack effect `(n -- s)` means that a number (an integer or float) is popped off the stack and a string is pushed onto the stack. Here is a complete table of stack effect symbols and what they mean:
 #### Symbol  | Meaning  
-###### i   | An integer
+ i   | An integer
 
-###### f   | A float
+ f   | A float
 
-###### s   | A string
+ n   | An int or a float
 
-###### c   | A code object
+ s   | A string
 
-###### l   | A list
+ c   | A code object
 
-###### a   | Anything
+ l   | A list
 
-###### sym | A symbol
+ a   | Anything
 
-###### b   | A bool
+ sym | A symbol
+
+ b   | A bool
 
 If a word deals with other types of data, it will explictly name it in the stack effect. For example, `(file -- )` means that a file object is popped off and nothing is pushed onto the stack.
 
