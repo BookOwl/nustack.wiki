@@ -1,6 +1,6 @@
 
 # Time - time wrapper for Nustack
-Import with`std::Time importext
+Import with`std::Time import
 ## Exported Functions:
 
 ### ctime
@@ -19,5 +19,11 @@ Sleeps for n seconds
 `( -- f)`
 
 Returns the seconds since the epoch
+
+
+### timestr
+`( -- s)`
+
+Returns a human readable time string
 
 

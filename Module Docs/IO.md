@@ -1,6 +1,6 @@
 
 # IO - basic file IO
-Import with `std::IO importext
+Import with `std::IO import
 ## Exported Functions:
 
 ### close

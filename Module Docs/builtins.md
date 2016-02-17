@@ -3,34 +3,71 @@
 You don't need to import this, it is loaded automatically.
 ## Exported Functions:
 
-### *
+### &, and
+`(b1 b2 -- b)`
+
+Returns true if b1 and b2 are true
+
+
+### *, mul
 `(n n -- n)`
 
 Multiplies 2 numbers
 
 
-### +
+### +, add
 `(n n -- n)`
 
 Adds two numbers
 
 
-### -
-`(n n -- n)`
+### =, eq
+`(a1 a2 -- b)`
 
-Subtracts 2 numbers
+Returns true if the top two values on the stack equal each other
 
 
-### def
+### break
+`( -- )`
+
+Breaks out of a loop
+
+
+### define, def
 `(a s -- )`
 
 Defines a value in the current scope
 
 
-### div
+### div, /
 `(n n -- n)`
 
 Divides 2 numbers
+
+
+### do.while
+`(c c -- )`
+
+Pops two code objects. While running the first code object results in #t, the second code object is run.
+The second code object is run at least once.
+
+
+### drop
+`(a -- )`
+
+Pops the top of the stack
+
+
+### dup
+`(a -- a a)`
+
+Duplicates the top of the stack
+
+
+### forever
+`(c -- )`
+
+Executes a code object repeatedly forever
 
 
 ### if
@@ -39,22 +76,40 @@ Divides 2 numbers
 Performs if branching
 
 
-### importext
+### imp, import
 `(sym -- )`
 
-Import extension module
+None
 
 
-### importnu
+### import*, imp*
 `(sym -- )`
 
-Import Nustack module
+None
 
 
-### input
+### input, in
 `(a -- s)`
 
 Shows a, prompts for input, and returns it as a string
+
+
+### not
+`(b1 -- b)`
+
+Returns true if b1 and b2 are true
+
+
+### or, |
+`(b1 b2 -- b)`
+
+Returns true if b1 or b2 are true
+
+
+### over
+`(a1 a2 -- a1 a2 a1)`
+
+Adds the item next to the top of the stack to the top of the stack
 
 
 ### peek
@@ -87,6 +142,18 @@ Shows the top of the stack and its type
 Shows the current scopes
 
 
+### sub, -
+`(n n -- n)`
+
+Subtracts 2 numbers
+
+
+### swap
+`(a1 a2 -- a2 a1)`
+
+Swaps the two things on top of the stack
+
+
 ### to.bool
 `(a -- b)`
 
@@ -115,3 +182,12 @@ Pops a value a from the stack and converts it to a string
 `(a -- sym)`
 
 Pops a value a from the stack and converts it to a symbol
+
+
+### while
+`(c c -- )`
+
+Pops two code objects. While running the first code object results in #t, the second code object is run.
+The second code object might not run at all
+
+

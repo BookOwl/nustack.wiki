@@ -1,5 +1,5 @@
 # Reading the module documentation
-The first section in a module documentation page gives the name of the module and a short description of it. It also tells if you need to use `importnu` or `importext` to import it._[1]_
+The first section in a module documentation page gives the name of the module and a short description of it.
 
 The rest of the page describes all of the words exported by the module. Here is a sample description to demonstrate:
 
@@ -32,7 +32,3 @@ A stack effect is a simple description of what a word does to the stack. For exa
  b   | A bool
 
 If a word deals with other types of data, it will explictly name it in the stack effect. For example, `(file -- )` means that a file object is popped off and nothing is pushed onto the stack.
-
-
----
-**[1]** Soon this won't matter and you can just use `import`, but for now you have to use `importnu` for Nustack modules and `importext` for extension modules (including most of the standard library)
