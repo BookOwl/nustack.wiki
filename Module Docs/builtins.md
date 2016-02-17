@@ -3,22 +3,16 @@
 You don't need to import this, it is loaded automatically.
 ## Exported Functions:
 
-### &, and
-`(b1 b2 -- b)`
-
-Returns true if b1 and b2 are true
-
-
 ### *, mul
 `(n n -- n)`
 
 Multiplies 2 numbers
 
 
-### +, add
+### /, div
 `(n n -- n)`
 
-Adds two numbers
+Divides 2 numbers
 
 
 ### =, eq
@@ -27,22 +21,28 @@ Adds two numbers
 Returns true if the top two values on the stack equal each other
 
 
+### add, +
+`(n n -- n)`
+
+Adds two numbers
+
+
+### and, &
+`(b1 b2 -- b)`
+
+Returns true if b1 and b2 are true
+
+
 ### break
 `( -- )`
 
 Breaks out of a loop
 
 
-### define, def
+### def, define
 `(a s -- )`
 
 Defines a value in the current scope
-
-
-### div, /
-`(n n -- n)`
-
-Divides 2 numbers
 
 
 ### do.while
@@ -88,10 +88,16 @@ None
 None
 
 
-### input, in
+### in, input
 `(a -- s)`
 
 Shows a, prompts for input, and returns it as a string
+
+
+### mod, %
+`(n n -- n)`
+
+Returns the modulo of 2 numbers
 
 
 ### not
