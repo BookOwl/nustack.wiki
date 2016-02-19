@@ -3,10 +3,17 @@
 Import with `std::Seq import
 ## Exported Functions:
 
-### filter
-`(sequence1 c -- sequence2)`
+### butfirst
+`(sequence -- a)`
 
-Filters a sequence.
+None
+
+
+### contains
+`(sequence a -- b)`
+
+Returns #t if the sequence contains a.
+Do not use this for string, use String::contains instead.
 
 
 ### first
@@ -15,16 +22,10 @@ Filters a sequence.
 None
 
 
-### for.each
-`(sequence c -- )`
+### length, len
+`(sequence -- i)`
 
-Calls a code object for each item of a sequence
-
-
-### map
-`(sequence1 c -- sequence2)`
-
-Maps a code object over each item of a sequence and collects the results as a new list.
+Return the length of a sequence
 
 
 ### nth
@@ -45,16 +46,10 @@ None
 None
 
 
-### reduce
-`(sequence1 a c -- a)`
+### repeat
+`(sequence1 i -- sequence2)`
 
-Reduces a sequence to a single value
-
-
-### rest
-`(sequence -- a)`
-
-None
+Repeats sequence1 i times
 
 
 ### reverse

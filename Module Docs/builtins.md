@@ -3,12 +3,6 @@
 You don't need to import this, it is loaded automatically.
 ## Exported Functions:
 
-### *, mul
-`(n n -- n)`
-
-Multiplies 2 numbers
-
-
 ### /, div
 `(n n -- n)`
 
@@ -39,7 +33,7 @@ Returns true if b1 and b2 are true
 Breaks out of a loop
 
 
-### def, define
+### define, def
 `(a s -- )`
 
 Defines a value in the current scope
@@ -64,6 +58,18 @@ Pops the top of the stack
 Duplicates the top of the stack
 
 
+### filter
+`(sequence1 c -- sequence2)`
+
+Filters a sequence.
+
+
+### for.each
+`(sequence c -- )`
+
+Calls a code object for each item of a sequence
+
+
 ### forever
 `(c -- )`
 
@@ -76,28 +82,40 @@ Executes a code object repeatedly forever
 Performs if branching
 
 
-### imp, import
-`(sym -- )`
-
-None
-
-
 ### import*, imp*
 `(sym -- )`
 
 None
 
 
-### in, input
+### import, imp
+`(sym -- )`
+
+None
+
+
+### input, in
 `(a -- s)`
 
 Shows a, prompts for input, and returns it as a string
+
+
+### map
+`(sequence1 c -- sequence2)`
+
+Maps a code object over each item of a sequence and collects the results as a new list.
 
 
 ### mod, %
 `(n n -- n)`
 
 Returns the modulo of 2 numbers
+
+
+### mul, *
+`(n n -- n)`
+
+Multiplies 2 numbers
 
 
 ### not
@@ -128,6 +146,12 @@ Shows the top of the stack without popping it.
 `(a -- a)`
 
 Shows the top of the stack and its type without popping it.
+
+
+### reduce
+`(sequence1 a c -- a)`
+
+Reduces a sequence to a single value
 
 
 ### show
