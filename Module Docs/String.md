@@ -16,6 +16,12 @@ Do not use this for arbitary sequences, use Seq::contains instead.
 Returns a new string formed by inserting s1 between every member of sequence.
 
 
+### replace
+`(s1 s2 s3 -- s4)`
+
+Returns a new string obtained by replacing all instances of s2 in s1 with s3
+
+
 ### split
 `(s1 s2 -- l)`
 

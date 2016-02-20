@@ -3,6 +3,24 @@
 You don't need to import this, it is loaded automatically.
 ## Exported Functions:
 
+### *, mul
+`(n n -- n)`
+
+Multiplies 2 numbers
+
+
+### +, add
+`(n n -- n)`
+
+Adds two numbers
+
+
+### -, sub
+`(n n -- n)`
+
+Subtracts 2 numbers
+
+
 ### /, div
 `(n n -- n)`
 
@@ -13,12 +31,6 @@ Divides 2 numbers
 `(a1 a2 -- b)`
 
 Returns true if the top two values on the stack equal each other
-
-
-### add, +
-`(n n -- n)`
-
-Adds two numbers
 
 
 ### and, &
@@ -76,6 +88,12 @@ Calls a code object for each item of a sequence
 Executes a code object repeatedly forever
 
 
+### gt, >
+`(a1 a2 -- b)`
+
+Returns true if a1 > a2
+
+
 ### if
 `(b c c -- )`
 
@@ -100,6 +118,12 @@ None
 Shows a, prompts for input, and returns it as a string
 
 
+### lt, <
+`(a1 a2 -- b)`
+
+Returns true if a1 < a2
+
+
 ### map
 `(sequence1 c -- sequence2)`
 
@@ -110,12 +134,6 @@ Maps a code object over each item of a sequence and collects the results as a ne
 `(n n -- n)`
 
 Returns the modulo of 2 numbers
-
-
-### mul, *
-`(n n -- n)`
-
-Multiplies 2 numbers
 
 
 ### not
@@ -154,6 +172,18 @@ Shows the top of the stack and its type without popping it.
 Reduces a sequence to a single value
 
 
+### repeat.n
+`(cn -- )`
+
+Calls c n times
+
+
+### rot
+`(a1 a2 a3 -- a2 a3 a1)`
+
+Rotates the top 3 items on the stack
+
+
 ### show
 `(a -- )`
 
@@ -170,12 +200,6 @@ Shows the top of the stack and its type
 `( -- )`
 
 Shows the current scopes
-
-
-### sub, -
-`(n n -- n)`
-
-Subtracts 2 numbers
 
 
 ### swap

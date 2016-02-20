@@ -3,6 +3,12 @@
 Import with `std::Seq import
 ## Exported Functions:
 
+### append
+`(sequence a -- sequence)`
+
+Appends a datum to a sequence
+
+
 ### butfirst
 `(sequence -- a)`
 
@@ -32,6 +38,12 @@ Return the length of a sequence
 `(sequence n -- a)`
 
 Returns the nth item of a sequence (eg. list or string)
+
+
+### pop
+`(sequence --  a)`
+
+Pops an item from the end of a sequence
 
 
 ### range
