@@ -3,22 +3,16 @@
 You don't need to import this, it is loaded automatically.
 ## Exported Functions:
 
+### %, mod
+`(n n -- n)`
+
+Returns the modulo of 2 numbers
+
+
 ### *, mul
 `(n n -- n)`
 
 Multiplies 2 numbers
-
-
-### +, add
-`(n n -- n)`
-
-Adds two numbers
-
-
-### -, sub
-`(n n -- n)`
-
-Subtracts 2 numbers
 
 
 ### /, div
@@ -27,16 +21,23 @@ Subtracts 2 numbers
 Divides 2 numbers
 
 
-### =, eq
-`(a1 a2 -- b)`
+### add, +
+`(n n -- n)`
 
-Returns true if the top two values on the stack equal each other
+Adds two numbers
 
 
 ### and, &
 `(b1 b2 -- b)`
 
 Returns true if b1 and b2 are true
+
+
+### argv
+`( -- l)`
+
+Returns a list of the command line arguments passed to the program.
+The first item is either the name of the program or <<INTERACTIVE>>
 
 
 ### break
@@ -70,6 +71,12 @@ Pops the top of the stack
 Duplicates the top of the stack
 
 
+### eq, =
+`(a1 a2 -- b)`
+
+Returns true if the top two values on the stack equal each other
+
+
 ### filter
 `(sequence1 c -- sequence2)`
 
@@ -100,19 +107,19 @@ Returns true if a1 > a2
 Performs if branching
 
 
+### imp, import
+`(sym -- )`
+
+None
+
+
 ### import*, imp*
 `(sym -- )`
 
 None
 
 
-### import, imp
-`(sym -- )`
-
-None
-
-
-### input, in
+### in, input
 `(a -- s)`
 
 Shows a, prompts for input, and returns it as a string
@@ -128,12 +135,6 @@ Returns true if a1 < a2
 `(sequence1 c -- sequence2)`
 
 Maps a code object over each item of a sequence and collects the results as a new list.
-
-
-### mod, %
-`(n n -- n)`
-
-Returns the modulo of 2 numbers
 
 
 ### not
@@ -200,6 +201,12 @@ Shows the top of the stack and its type
 `( -- )`
 
 Shows the current scopes
+
+
+### sub, -
+`(n n -- n)`
+
+Subtracts 2 numbers
 
 
 ### swap

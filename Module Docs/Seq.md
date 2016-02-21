@@ -40,6 +40,24 @@ Return the length of a sequence
 Returns the nth item of a sequence (eg. list or string)
 
 
+### pack.n
+`(... i -- l)`
+
+Creates a list from the top i items on the stack not including i
+
+
+### pack2
+`(a1 a2 -- [a1 a2])`
+
+Creates a list from the top 2 items on the stack
+
+
+### pack3
+`(a1 a2 a3 -- [a1 a2 a3])`
+
+Creates a list from the top 3 items on the stack
+
+
 ### pop
 `(sequence --  a)`
 
@@ -80,5 +98,11 @@ None
 `(sequence1 n1 n2 -- sequence2)`
 
 Slices a seuence from n1 to n2
+
+
+### unpack
+`(sequence -- a...)`
+
+Unpacks a sequence
 
 
