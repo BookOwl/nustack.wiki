@@ -3,28 +3,28 @@
 You don't need to import this, it is loaded automatically.
 ## Exported Functions:
 
-### %, mod
-`(n n -- n)`
-
-Returns the modulo of 2 numbers
-
-
 ### *, mul
 `(n n -- n)`
 
 Multiplies 2 numbers
 
 
-### /, div
-`(n n -- n)`
-
-Divides 2 numbers
-
-
-### add, +
+### +, add
 `(n n -- n)`
 
 Adds two numbers
+
+
+### -, sub
+`(n n -- n)`
+
+Subtracts 2 numbers
+
+
+### >, gt
+`(a1 a2 -- b)`
+
+Returns true if a1 > a2
 
 
 ### and, &
@@ -46,10 +46,25 @@ The first item is either the name of the program or <<INTERACTIVE>>
 Breaks out of a loop
 
 
+### cond
+`(l -- )`
+
+Takes a list of 2 item lists.
+The first item must be a code object that is run to produce a boolean value.
+If the result of running the first code object is `#t`, the second item in the list,
+which must be a code object, is run.
+
+
 ### define, def
 `(a s -- )`
 
 Defines a value in the current scope
+
+
+### div, /
+`(n n -- n)`
+
+Divides 2 numbers
 
 
 ### do.while
@@ -95,25 +110,19 @@ Calls a code object for each item of a sequence
 Executes a code object repeatedly forever
 
 
-### gt, >
-`(a1 a2 -- b)`
-
-Returns true if a1 > a2
-
-
 ### if
 `(b c c -- )`
 
 Performs if branching
 
 
-### imp, import
+### imp*, import*
 `(sym -- )`
 
 None
 
 
-### import*, imp*
+### import, imp
 `(sym -- )`
 
 None
@@ -137,16 +146,16 @@ Returns true if a1 < a2
 Maps a code object over each item of a sequence and collects the results as a new list.
 
 
+### mod, %
+`(n n -- n)`
+
+Returns the modulo of 2 numbers
+
+
 ### not
 `(b1 -- b)`
 
 Returns true if b1 and b2 are true
-
-
-### or, |
-`(b1 b2 -- b)`
-
-Returns true if b1 or b2 are true
 
 
 ### over
@@ -203,12 +212,6 @@ Shows the top of the stack and its type
 Shows the current scopes
 
 
-### sub, -
-`(n n -- n)`
-
-Subtracts 2 numbers
-
-
 ### swap
 `(a1 a2 -- a2 a1)`
 
@@ -250,5 +253,11 @@ Pops a value a from the stack and converts it to a symbol
 
 Pops two code objects. While running the first code object results in #t, the second code object is run.
 The second code object might not run at all
+
+
+### |, or
+`(b1 b2 -- b)`
+
+Returns true if b1 or b2 are true
 
 
