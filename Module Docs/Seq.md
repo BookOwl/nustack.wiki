@@ -28,7 +28,7 @@ Do not use this for string, use String::contains instead.
 None
 
 
-### length, len
+### len, length
 `(sequence -- i)`
 
 Return the length of a sequence

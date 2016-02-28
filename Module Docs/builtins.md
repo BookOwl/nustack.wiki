@@ -9,22 +9,28 @@ You don't need to import this, it is loaded automatically.
 Multiplies 2 numbers
 
 
-### +, add
+### /, div
 `(n n -- n)`
 
-Adds two numbers
+Divides 2 numbers
 
 
-### -, sub
-`(n n -- n)`
+### <, lt
+`(a1 a2 -- b)`
 
-Subtracts 2 numbers
+Returns true if a1 < a2
 
 
 ### >, gt
 `(a1 a2 -- b)`
 
 Returns true if a1 > a2
+
+
+### add, +
+`(n n -- n)`
+
+Adds two numbers
 
 
 ### and, &
@@ -55,16 +61,10 @@ If the result of running the first code object is `#t`, the second item in the l
 which must be a code object, is run.
 
 
-### define, def
+### def, define
 `(a s -- )`
 
 Defines a value in the current scope
-
-
-### div, /
-`(n n -- n)`
-
-Divides 2 numbers
 
 
 ### do.while
@@ -122,22 +122,16 @@ Performs if branching
 None
 
 
-### import, imp
+### imp, import
 `(sym -- )`
 
 None
 
 
-### in, input
+### input, in
 `(a -- s)`
 
 Shows a, prompts for input, and returns it as a string
-
-
-### lt, <
-`(a1 a2 -- b)`
-
-Returns true if a1 < a2
 
 
 ### map
@@ -210,6 +204,12 @@ Shows the top of the stack and its type
 `( -- )`
 
 Shows the current scopes
+
+
+### sub, -
+`(n n -- n)`
+
+Subtracts 2 numbers
 
 
 ### swap
