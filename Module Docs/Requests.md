@@ -21,7 +21,7 @@ Returns a request object that represents a DELETE request to the given url
 ### encode.params
 `(hash -- string)`
 
-Encode the hash mqp `hash` as a query string suitable to concatenate to the end of an url
+Encode the hash map `hash` as a query string suitable to concatenate to the end of an url
 
 
 ### get
