@@ -3,22 +3,10 @@
 You don't need to import this, it is loaded automatically.
 ## Exported Functions:
 
-### *, mul
+### -, sub
 `(n n -- n)`
 
-Multiplies 2 numbers
-
-
-### /, div
-`(n n -- n)`
-
-Divides 2 numbers
-
-
-### <, lt
-`(a1 a2 -- b)`
-
-Returns true if a1 < a2
+Subtracts 2 numbers
 
 
 ### >, gt
@@ -52,6 +40,12 @@ The first item is either the name of the program or <<INTERACTIVE>>
 Breaks out of a loop
 
 
+### call
+`(code -- )`
+
+Runs `code`, which can be either a code object or a python function
+
+
 ### cond
 `(l -- )`
 
@@ -65,6 +59,12 @@ which must be a code object, is run.
 `(a s -- )`
 
 Defines a value in the current scope
+
+
+### div, /
+`(n n -- n)`
+
+Divides 2 numbers
 
 
 ### do.while
@@ -116,22 +116,34 @@ Executes a code object repeatedly forever
 Performs if branching
 
 
-### imp*, import*
+### import*, imp*
 `(sym -- )`
 
 None
 
 
-### imp, import
+### import, imp
 `(sym -- )`
 
 None
 
 
-### input, in
+### in, input
 `(a -- s)`
 
 Shows a, prompts for input, and returns it as a string
+
+
+### lookup
+`(sym -- any)`
+
+Returns the variable that has the name of sym's val. Useful for dynamic variable lookup
+
+
+### lt, <
+`(a1 a2 -- b)`
+
+Returns true if a1 < a2
 
 
 ### map
@@ -146,10 +158,22 @@ Maps a code object over each item of a sequence and collects the results as a ne
 Returns the modulo of 2 numbers
 
 
+### mul, *
+`(n n -- n)`
+
+Multiplies 2 numbers
+
+
 ### not
 `(b1 -- b)`
 
 Returns true if b1 and b2 are true
+
+
+### or, |
+`(b1 b2 -- b)`
+
+Returns true if b1 or b2 are true
 
 
 ### over
@@ -168,6 +192,18 @@ Shows the top of the stack without popping it.
 `(a -- a)`
 
 Shows the top of the stack and its type without popping it.
+
+
+### raise
+` none `
+
+None
+
+
+### raise.details
+` none `
+
+None
 
 
 ### reduce
@@ -206,12 +242,6 @@ Shows the top of the stack and its type
 Shows the current scopes
 
 
-### sub, -
-`(n n -- n)`
-
-Subtracts 2 numbers
-
-
 ### swap
 `(a1 a2 -- a2 a1)`
 
@@ -248,16 +278,16 @@ Pops a value a from the stack and converts it to a string
 Pops a value a from the stack and converts it to a symbol
 
 
+### try
+` none `
+
+None
+
+
 ### while
 `(c c -- )`
 
 Pops two code objects. While running the first code object results in #t, the second code object is run.
 The second code object might not run at all
-
-
-### |, or
-`(b1 b2 -- b)`
-
-Returns true if b1 or b2 are true
 
 
